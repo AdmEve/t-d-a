@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Node / Frontend (Telegram Mini App)
+node_modules/
+dist/
+build/
+.next/
+out/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# Python (Telegram Bot / Backend)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Databases & local storage
+*.sqlite3
+*.db
+pgdata/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
