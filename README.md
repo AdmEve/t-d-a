@@ -46,12 +46,17 @@ Mainstream dating apps suffer from **endless doom-swiping, dead "hey" conversati
    - Initial database schema sketch.
    - Phased MVP execution plan.
 
+5. **[05 — Architecture Analysis, Locked MVP Decisions & Design Q&A](docs/05-analysis-and-design-qa.md)**
+   - Technical review & 6 critical blind spots fixed (Mini App `file_id` rendering via R2/S3, server-side photo blurring, Iran MTProto proxy resilience, Video Circle anti-spoofing, schema hardening).
+   - **Locked-in MVP v1 decisions (Q1–Q9)** from the interactive `/grill-me` session (Persian RTL Tehran launch, Hybrid Mini App + Bot, optional Video Circle badge, user-selectable photo blur, 15/day discovery cap, *Guess to Match* + *Simultaneous Reveal* games, 3-slot Bot relay chat with Swipe-to-Reply).
+   - **Remaining 4 questions (Q10–Q13)** to finish tomorrow before scaffolding code.
+
 ---
 
 ## Where to Pick Up Next
 
-Review **[docs/04-roadmap-and-open-decisions.md](docs/04-roadmap-and-open-decisions.md)** to lock in:
-1. **Target niche / launch city or community** (to beat the cold-start problem).
-2. **Core product loop** (Anytime async browsing vs. 9 PM Live Drop, or both).
-3. **First 1–2 icebreaker game mechanics** for MVP v1.
-4. **Tech stack choice** (e.g., Python `aiogram` + React/Next.js Mini App + PostgreSQL, or Full-Stack TypeScript with `grammY` + Next.js).
+Open **[docs/05-analysis-and-design-qa.md](docs/05-analysis-and-design-qa.md)** (**Part 3: Where to Resume Tomorrow**) to finish the final 4 decisions:
+1. **Q10:** Moderation, anti-spam & chat safety rules (10-message ID-reveal threshold + private Admin Telegram moderation channel).
+2. **Q11:** Launch monetization in Iran (Free / Invite-to-Unlock first vs. Telegram Stars on day 1).
+3. **Q12:** Final tech stack (`Python aiogram + FastAPI + React` vs. `TypeScript grammY + Fastify/Next.js + React`).
+4. **Q13:** Local Docker setup (`postgres`, `redis`, `minio`) & production domain/VPS setup.
