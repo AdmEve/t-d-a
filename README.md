@@ -56,10 +56,25 @@ Mainstream dating apps suffer from **endless doom-swiping, dead "hey" conversati
 
 7. **[07 — Final MVP Technical Architecture, UI Design System & Database Schema](docs/07-mvp-technical-spec.md)**
    - Full-Stack TypeScript monorepo blueprint (`grammY` + `Fastify` + `Drizzle ORM` + `PostgreSQL` + `Redis` + `MinIO/R2` + `React/Vite/Tailwind RTL/Framer Motion`).
-   - Hardened PostgreSQL schema and 4-step Phase 1 build order.
+   - Hardened PostgreSQL schema and city-only location privacy.
+
+8. **[08 — Updated Execution Roadmap (Phase 1 Done → Phase 2, Phase 3 & Launch)](docs/08-phase-2-and-3-roadmap.md)**
+   - Summary of everything completed in **Phase 1 MVP** (`apps/server`, `apps/miniapp`, `packages/shared`).
+   - Detailed plans for **Phase 2** (*Sync or Debate*, *Friend Vouch*, in-card Video Circle/Voice player, multi-photo carousel & profile editor), **Phase 3** (*9 PM Live Lounge*, *Draft Our First Date*, Founder Revenue Dashboard), and the **Production Launch & OpSec Checklist**.
 
 ---
 
-## Next Step: Build Phase 1 MVP
+## Quick Start (Run Phase 1 MVP Locally)
 
-All product, monetization, safety, and stack decisions are locked in! Proceed straight to **Step 1 of [docs/07-mvp-technical-spec.md](docs/07-mvp-technical-spec.md)** to scaffold the Full-Stack TypeScript monorepo and `docker-compose.yml`.
+```bash
+npm install
+npm run db:seed
+npm run dev
+```
+
+- **Mini App UI (Persian RTL):** `http://127.0.0.1:5173` *(use the top Dev Persona Switcher when testing outside Telegram)*
+- **Fastify API & Bot Server:** `http://127.0.0.1:3001`
+- **Run Automated Integration Tests:** `npm test`
+- **Docker Databases (PostgreSQL 16 + Redis 7 + MinIO):** `docker compose up -d`
+
+See **[docs/08-phase-2-and-3-roadmap.md](docs/08-phase-2-and-3-roadmap.md)** for **Phase 2**, **Phase 3**, and the **Production Launch** steps.
