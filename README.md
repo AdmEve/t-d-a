@@ -46,17 +46,20 @@ Mainstream dating apps suffer from **endless doom-swiping, dead "hey" conversati
    - Initial database schema sketch.
    - Phased MVP execution plan.
 
-5. **[05 — Architecture Analysis, Locked MVP Decisions & Design Q&A](docs/05-analysis-and-design-qa.md)**
-   - Technical review & 6 critical blind spots fixed (Mini App `file_id` rendering via R2/S3, server-side photo blurring, Iran MTProto proxy resilience, Video Circle anti-spoofing, schema hardening).
-   - **Locked-in MVP v1 decisions (Q1–Q9)** from the interactive `/grill-me` session (Persian RTL Tehran launch, Hybrid Mini App + Bot, optional Video Circle badge, user-selectable photo blur, 15/day discovery cap, *Guess to Match* + *Simultaneous Reveal* games, 3-slot Bot relay chat with Swipe-to-Reply).
-   - **Remaining 4 questions (Q10–Q13)** to finish tomorrow before scaffolding code.
+5. **[05 — Architecture Analysis & Complete Locked MVP Decisions (Q1–Q13)](docs/05-analysis-and-design-qa.md)**
+   - Technical review & 6 critical gaps solved (dual `tg_file_id` + R2/MinIO media storage, server-side `sharp` photo blurring, Iran MTProto resilience, Video Circle anti-spoofing, schema hardening).
+   - Complete record of all **13 locked MVP decisions** from `/grill-me`.
+
+6. **[06 — Deep-Dive Monetization & Founder Safety Blueprint](docs/06-monetization-and-safety-blueprint.md)**
+   - Founder Operational Security (OpSec) rules (zero Iranian bank touchpoints, non-`+98` Bot account, European VPS behind Cloudflare, why local Star/Premium reselling is unsafe).
+   - High-converting commercial model: **All-Access VIP Packages (`150⭐` Weekly / `380⭐` Auto-Renew Monthly / `890⭐` Quarterly) + `75⭐` Decoy Single Unlock + Priority Gold Intros & Spotlight Boosts + Incognito Mode + 48h Video/Referral VIP Trials + 25% Telegram Native Affiliate Program**.
+
+7. **[07 — Final MVP Technical Architecture, UI Design System & Database Schema](docs/07-mvp-technical-spec.md)**
+   - Full-Stack TypeScript monorepo blueprint (`grammY` + `Fastify` + `Drizzle ORM` + `PostgreSQL` + `Redis` + `MinIO/R2` + `React/Vite/Tailwind RTL/Framer Motion`).
+   - Hardened PostgreSQL schema and 4-step Phase 1 build order.
 
 ---
 
-## Where to Pick Up Next
+## Next Step: Build Phase 1 MVP
 
-Open **[docs/05-analysis-and-design-qa.md](docs/05-analysis-and-design-qa.md)** (**Part 3: Where to Resume Tomorrow**) to finish the final 4 decisions:
-1. **Q10:** Moderation, anti-spam & chat safety rules (10-message ID-reveal threshold + private Admin Telegram moderation channel).
-2. **Q11:** Launch monetization in Iran (Free / Invite-to-Unlock first vs. Telegram Stars on day 1).
-3. **Q12:** Final tech stack (`Python aiogram + FastAPI + React` vs. `TypeScript grammY + Fastify/Next.js + React`).
-4. **Q13:** Local Docker setup (`postgres`, `redis`, `minio`) & production domain/VPS setup.
+All product, monetization, safety, and stack decisions are locked in! Proceed straight to **Step 1 of [docs/07-mvp-technical-spec.md](docs/07-mvp-technical-spec.md)** to scaffold the Full-Stack TypeScript monorepo and `docker-compose.yml`.
