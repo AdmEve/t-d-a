@@ -1,0 +1,24 @@
+{
+  "name": "t-d-a",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:shared": "npm run build -w @tda/shared",
+    "build": "npm run build -w @tda/shared && npm run build -w @tda/server && npm run build -w @tda/miniapp",
+    "dev:server": "npm run dev -w @tda/server",
+    "dev:miniapp": "npm run dev -w @tda/miniapp",
+    "dev": "concurrently -k -n server,miniapp -c cyan,magenta \"npm run dev -w @tda/server\" \"npm run dev -w @tda/miniapp\"",
+    "db:seed": "npm run db:seed -w @tda/server",
+    "test": "npm run build -w @tda/shared && npm run test -w @tda/server",
+    "typecheck": "npm run build -w @tda/shared && npm run typecheck -w @tda/server && npm run typecheck -w @tda/miniapp"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.2"
+  }
+}

@@ -27,6 +27,8 @@ env/
 *.sqlite3
 *.db
 pgdata/
+.local-data/
+*.tsbuildinfo
 
 # OS & Editors
 .DS_Store
